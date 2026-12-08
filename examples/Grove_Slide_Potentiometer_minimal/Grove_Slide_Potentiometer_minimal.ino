@@ -27,14 +27,15 @@ void loop() {
     // analogRead liefert einen Wert von 0 bis 1023
     int reglerWert = analogRead(reglerPin);
 
-    Serial.print("Regler: ");
+    // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+    Serial.print("Regler:");
     Serial.print(reglerWert);
     if (reglerWert > schwellWert) {
         digitalWrite(ledPin, HIGH);
-        Serial.println(" → LED an");
+        Serial.println(",LED:1");
     } else {
         digitalWrite(ledPin, LOW);
-        Serial.println(" → LED aus");
+        Serial.println(",LED:0");
     }
     delay(100);
 }

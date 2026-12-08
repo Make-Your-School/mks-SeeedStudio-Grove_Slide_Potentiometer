@@ -12,4 +12,9 @@ Die Position des Schiebe-Reglers wird gemessen und schaltet eine LED.
 
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
-- dort erscheint der gemessene Wert (0 bis 1023) und ob die LED an ist, z.B. `Regler: 712 → LED an`
+- dort erscheint der gemessene Wert (0 bis 1023) und ob die LED an ist, z.B. `Regler:712,LED:1` (`LED:1` = an, `LED:0` = aus)
+
+## Serieller Plotter
+
+Du kannst die Werte auch als Kurve ansehen: schließe den Seriellen Monitor und öffne in der
+Arduino IDE unter _Werkzeuge_ den _Seriellen Plotter_ (Geschwindigkeit 115200).
