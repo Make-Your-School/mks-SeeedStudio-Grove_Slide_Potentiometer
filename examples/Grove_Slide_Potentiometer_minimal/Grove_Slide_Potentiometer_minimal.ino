@@ -24,6 +24,7 @@ void setup() {
 }
 
 void loop() {
+    // analogRead liefert einen Wert von 0 bis 1023
     int reglerWert = analogRead(reglerPin);
 
     Serial.print("Regler: ");
