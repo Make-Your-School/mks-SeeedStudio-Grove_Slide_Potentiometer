@@ -1,3 +1,5 @@
+// minimal Beispiel für den Schiebe-Regler.
+// für eine Anleitung schaue in die readme.md Datei.
 
 int adcPin = A0; // select the input pin for the potentiometer
 int ledPin = A1; // select the pin for the LED
