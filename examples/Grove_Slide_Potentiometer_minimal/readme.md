@@ -9,5 +9,5 @@ Die Position des Schiebe-Reglers wird gemessen und schaltet eine LED.
 ## Serieller Monitor
 
 - öffne den Seriellen Monitor
-- stelle die Geschwindigkeit auf 9600 ein
+- stelle die Geschwindigkeit auf 115200 ein
 - dort erscheint der gemessene Wert (0 bis 1023)

@@ -6,7 +6,7 @@ int ledPin = A1; // select the pin for the LED
 int adcIn = 0;   // variable to store the value coming from the sensor
 void setup()
 {
-    Serial.begin(9600); // init serial to 9600b/s
+    Serial.begin(115200); // init serial to 115200b/s
     pinMode(ledPin, OUTPUT); // set ledPin to OUTPUT
     Serial.println("Sliding Potentiometer Test Code!!");
 }
