@@ -1,5 +1,6 @@
 // minimal Beispiel für den Schiebe-Regler.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Slide_Potentiometer
 
 // Analog Pin, an dem der Schiebe-Regler angeschlossen ist
 const int reglerPin = A0;
