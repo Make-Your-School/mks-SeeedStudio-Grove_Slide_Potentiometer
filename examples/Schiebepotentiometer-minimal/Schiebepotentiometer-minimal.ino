@@ -18,7 +18,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_Slide_Potentiometer_minimal.ino");
+    Serial.println("Schiebepotentiometer-minimal.ino");
 
     pinMode(ledPin, OUTPUT);
 }
